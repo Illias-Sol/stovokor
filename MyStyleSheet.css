@@ -1,0 +1,45 @@
+body {
+background-color: white;
+font-family:"Times New Roman",Times,serif;
+font-size: 12pt;
+color:#800000;
+text-align: center;
+}
+
+h1 {
+display: inline-block;
+background-color: gray;
+font-size: 32pt;
+color: white;
+padding: 5px 10px;
+margin: 20px auto;
+text-align: center;
+}
+
+h2 {
+text-align: left;
+background-color: #100000;
+color: white;
+}
+
+p {
+font-family:"Times New Roman", Times, serif;
+font-size:12pt;
+color:black;
+text-align:left;
+}
+
+img {
+  display: block;
+  float: right:
+  margin: 0 15px 15px 0;
+}
+
+p.shrt {
+  display: inline-block;
+  background-color: gray;
+  width: 600px;
+  padding: 5px 10px:
+  margin: 10px 0;
+  text-align: center:
+}
